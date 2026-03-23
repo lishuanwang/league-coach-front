@@ -1,2 +1,32 @@
-# league-coach-front
-league-coach-front
+# LOL 教练助手（Electron + Java）
+
+这是一个面向 Windows 的《英雄联盟》桌面辅助工具规划仓库，目标是通过 **Electron + React** 提供桌面端与悬浮窗体验，通过 **Java + Spring Boot** 读取 LOL 本地数据并输出出装推荐结果。
+
+## 当前仓库内容
+
+- `docs/mvp-development-checklist.md`：一页版开发任务清单，覆盖项目目标、技术栈、阶段拆分、接口范围、里程碑与推荐执行顺序。
+
+## 建议的第一阶段实现顺序
+
+1. 初始化 Electron + React + Vite 主应用骨架。
+2. 初始化 Java Spring Boot 本地服务。
+3. 先打通 `Java 推荐接口 -> Electron 页面展示 -> Overlay 悬浮窗展示` 这条最短链路。
+4. 再补齐设置、托盘、提醒、状态轮询等外围能力。
+
+## 第一阶段 MVP 验收标准
+
+- Electron 主窗口可以正常打开。
+- Java 服务可以本地启动。
+- 前端可以读取当前对局数据。
+- 页面可以展示推荐装备。
+- 悬浮窗可以展示主推荐结果。
+
+## 后续建议
+
+当仓库开始落地代码后，可继续补充：
+
+- Monorepo 目录结构说明。
+- 前后端本地联调脚本。
+- 环境变量模板。
+- 推荐引擎规则样例。
+- 版本发布与安装包说明。
